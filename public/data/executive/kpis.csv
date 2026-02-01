@@ -1,0 +1,6 @@
+id,title,value,change,trend,source,isRisk,isNegative
+total_assets,Total Assets,$4.2B,+12%,up,Core Banking,false,false
+net_profit,Net Profit (YTD),$320M,+8.5%,up,Finance GL,false,false
+loan_portfolio,Total Loan Portfolio,$2.8B,+15%,up,Lending Core,false,false
+npl_ratio,NPL Ratio,3.2%,-0.1%,down,Risk Engine,true,true
+cust_base,Cust. Base,850K,+5%,up,CRM,false,false

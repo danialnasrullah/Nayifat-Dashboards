@@ -1,0 +1,58 @@
+:root {
+  /* Brand Colors - Professional Financial Palette */
+  --color-primary: #0f172a; /* Slate 900 */
+  --color-primary-light: #1e293b; /* Slate 800 */
+  --color-secondary: #0ea5e9; /* Sky 500 */
+  
+  /* Backgrounds */
+  --bg-body: #f1f5f9; /* Slate 100 */
+  --bg-card: #ffffff;
+  --bg-sidebar: #0f172a;
+  --bg-header: #ffffff;
+  
+  /* Typography */
+  --text-main: #0f172a;
+  --text-secondary: #64748b; /* Slate 500 */
+  --text-inverted: #ffffff;
+  --text-accent: #0284c7;
+  
+  /* Status Colors */
+  --color-success: #10b981; /* Emerald 500 */
+  --color-warning: #f59e0b; /* Amber 500 */
+  --color-error: #ef4444; /* Red 500 */
+  --color-info: #3b82f6; /* Blue 500 */
+  
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  
+  /* Borders */
+  --border-color: #e2e8f0; /* Slate 200 */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+  /* Chart Colors (Recharts) */
+  --chart-1: #0ea5e9;
+  --chart-2: #3b82f6;
+  --chart-3: #6366f1;
+  --chart-4: #8b5cf6;
+  --chart-5: #10b981;
+}
+
+.dark {
+  /* Dark Mode Overrides (Optional foundation) */
+  --bg-body: #0f172a;
+  --bg-card: #1e293b;
+  --text-main: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --border-color: #334155;
+}
